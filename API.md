@@ -111,15 +111,15 @@ LLM katmanı yeni hesap yapmaz. Yalnız bu alanları okuyup metne çevirir ve me
 - Sabit görseller: sunum soruları ve sitedeki hazır sorular (`api/main.py` `GORSEL_TERCIHI`, TR + EN; yazılsa da tıklansa da) her zaman belirlenen görseli döndürür; model başka görsel seçerse sunucu geri çevirir. Denemede 24/24 tuttu.
   | Soru | Görsel |
   |---|---|
-  | Sistemin genel durumu nedir? / Atatürk OSB'nin toplam potansiyeli ne kadar? / Çatı 1415'in özetini ver. | kartlar |
+  | Sistemin özeti nedir? / Atatürk OSB'nin toplam potansiyeli ne kadar? / NPV'si en yüksek çatının özetini ver. | kartlar |
   | Çatıların durumlara göre dağılımı nedir? / Çatı türlerine göre toplam NPV nasıl dağılıyor? | pasta |
   | NPV'si en yüksek 8 sanayi çatısını grafikle göster. / Sanayide (kamuda) en öncelikli 10 çatı / kWp başına en çok getiri | cubuk_grafik |
   | Her koşulda öncelikli sanayi çatıları hangileri? | cubuk_grafik: grubun ilk 50'sinde kalma payı (Monte Carlo) |
-  | Çatı 47 ile çatı 1493'ü karşılaştır. / Sanayi ve kamu binalarını karşılaştırır mısın? | tablo, karşılaştırma düzeni |
+  | NPV'si en yüksek ve en düşük çatıyı karşılaştır. / Sanayi ve kamu binalarını karşılaştırır mısın? | tablo, karşılaştırma düzeni |
   | 100 (500) milyon TL bütçe / mevcut GES'li en büyük çatılar / yorumu olan çatılar | tablo (bütçede toplam satırı) |
 - Talimat ve araç tanımları önbelleğe alınır (Haiku 5.5: önbellekten okuma $0,01, yazma $0,125, giriş $0,10, çıkış $0,50 / 1M token).
 - Ölçüm (aynı 8 soru): önceki sistem $0,00181 / soru, önbellekli $0,00140, yeni sistem $0,00103 (−%43). 24 soruluk son turda ortalama $0,00086. 1.000 soru ~$0,9–1,0; canlı sitede günde 100 soru sınırıyla en fazla ~$2,6–3 / ay.
-- Sitede sohbetin başındaki 8 kart bu tablodaki sunum sorularıdır (genel durum, dağılım, türlere göre NPV, en iyi 8, çatı 1415 özeti, 47–1493 karşılaştırması, 100 milyon TL bütçe, her koşulda öncelikli); alt şeritte önce bunlar, sonra diğer hazır sorular.
+- Sitede sohbetin başındaki 8 kart bu tablodaki sunum sorularıdır (sistem özeti, dağılım, türlere göre NPV, en iyi 8, NPV'si en yüksek çatının özeti, NPV'si en yüksek ve en düşük çatının karşılaştırması, 100 milyon TL bütçe, her koşulda öncelikli); alt şeritte önce bunlar, sonra diğer hazır sorular.
 - Bilinen sınır: denetim sayıyı ve bilinen kalıpları yakalar; listede olmayan bir sözcükle kurulmuş yanlış yorumu yakalayamaz. Bu yüzden görsel varken metin tek, tanımlayıcı cümledir; bilgiyi görsel taşır.
 - Canlı yayın: cevap biçimi değişti (`gorseller`). Render (sunucu) ve Pages (site) birlikte güncellenmeli; yalnız biri güncellenirse eski site görselleri göstermez.
 

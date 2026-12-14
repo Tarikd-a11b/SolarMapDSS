@@ -623,6 +623,12 @@ def kullanim_kaydet(dil, soru, kullanim, tur, sonuc):
 # deger: (gorunum, duzen ya da None, modele ek ipucu)
 _SABIT = {
     "kartlar": ("kartlar", None, "Sorgu TEK satır döndürsün; 4–6 gösterge sütunu (sayı, güç, üretim, yatırım, NPV gibi)."),
+    # sistem ozeti: iki dilde ayni sayilar cikmasi icin sorgu sabit (toplam = v_cati'deki butun kayitlar, 1085)
+    "sistem_ozet": ("kartlar", None, "Tam olarak şu sorguyu kullan, sütun ekleme ya da çıkarma: SELECT count(*) AS toplam_cati, "
+                    "count(*) FILTER (WHERE durum = 'uygun') AS uygun_cati, sum(kwp) FILTER (WHERE durum = 'uygun') AS toplam_kwp, "
+                    "sum(kwh_yil) FILTER (WHERE durum = 'uygun') AS yillik_uretim_kwh, sum(yatirim_tl) AS toplam_yatirim_tl, "
+                    "sum(npv_tl) AS toplam_npv_tl FROM v_cati. Kartlar bu sorgunun 6 sütununun hepsini göstersin; toplam_cati kartı da "
+                    "olmalı. Metin tek cümle: toplam çatı (toplam_cati) ve uygun çatı sayısı, binlik ayırıcıyla (1.085 / 1,085)."),
     "pasta": ("pasta", None, "İlk sütun dilim adı, ikinci sütun toplanabilir pozitif değer; 2–6 dilim."),
     "cubuk": ("cubuk_grafik", None, "İlk sütun etiket (çatı numarası ya da ad), ikinci sütun çizilecek değer; SQL'de sıralı."),
     "tablo": ("tablo", "satir", ""),
@@ -639,18 +645,18 @@ _SABIT = {
 }
 GORSEL_TERCIHI = {
     # sunum sorulari
-    "sistemin genel durumu nedir": "kartlar",
-    "what is the overall status of the system": "kartlar",
+    "sistemin özeti nedir": "sistem_ozet",
+    "what is the summary of the system": "sistem_ozet",
     "çatıların durumlara göre dağılımı nedir": "pasta",
     "how are the roofs distributed by status": "pasta",
     "çatı türlerine göre toplam npv nasıl dağılıyor": "pasta",
     "how is total npv distributed by roof type": "pasta",
     "npvsi en yüksek 8 sanayi çatısını grafikle göster": "cubuk",
     "show the 8 industrial roofs with the highest npv in a chart": "cubuk",
-    "çatı 1415in özetini ver": "kartlar",
-    "give me a summary of roof 1415": "kartlar",
-    "çatı 47 ile çatı 1493ü karşılaştır": "karsilastirma",
-    "compare roof 47 and roof 1493": "karsilastirma",
+    "npvsi en yüksek çatının özetini ver": "kartlar",
+    "give me a summary of the roof with the highest npv": "kartlar",
+    "npvsi en yüksek ve en düşük çatıyı karşılaştır": "karsilastirma",
+    "compare the roofs with the highest and lowest npv": "karsilastirma",
     "100 milyon tl bütçeyle hangi çatılara öncelik verilmeli": "butce",
     "with a budget of 100 million tl which roofs should be prioritized": "butce",
     # sitedeki hazir sorular

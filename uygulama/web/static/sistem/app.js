@@ -1323,21 +1323,21 @@ function geriOdemeCiz() {
 // Cevapta adi gecen catilar yandaki haritada vurgulanir.
 // Sunum sorulari: her biri sunucuda sabit bir gorsel turune bagli (api/main.py GORSEL_TERCIHI)
 const SUNUM_SORULARI = EN ? [
-  "What is the overall status of the system?",
+  "What is the summary of the system?",
   "How are the roofs distributed by status?",
   "How is total NPV distributed by roof type?",
   "Show the 8 industrial roofs with the highest NPV in a chart.",
-  "Give me a summary of roof 1415.",
-  "Compare roof 47 and roof 1493.",
+  "Give me a summary of the roof with the highest NPV.",
+  "Compare the roofs with the highest and lowest NPV.",
   "With a budget of 100 million TL, which roofs should be prioritized?",
   "Which industrial roofs stay on top in every scenario?",
 ] : [
-  "Sistemin genel durumu nedir?",
+  "Sistemin özeti nedir?",
   "Çatıların durumlara göre dağılımı nedir?",
   "Çatı türlerine göre toplam NPV nasıl dağılıyor?",
   "NPV'si en yüksek 8 sanayi çatısını grafikle göster.",
-  "Çatı 1415'in özetini ver.",
-  "Çatı 47 ile çatı 1493'ü karşılaştır.",
+  "NPV'si en yüksek çatının özetini ver.",
+  "NPV'si en yüksek ve en düşük çatıyı karşılaştır.",
   "100 milyon TL bütçeyle hangi çatılara öncelik verilmeli?",
   "Her koşulda öncelikli sanayi çatıları hangileri?",
 ];
