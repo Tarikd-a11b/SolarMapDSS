@@ -115,7 +115,7 @@ const CEVIRI = {
 "İl ve ülke ölçeği": "Provincial and national scale",
 "Aynı yöntemin il ve ülke ölçeğine taşınarak çatı GES yatırımının bina bazında planlanması.": "Scaling the same method to provincial and national level to plan rooftop solar investment building by building.",
 "08 · Ekip": "08 · Team",
-"Proje ekibi": "Project team",
+"PROJE EKİBİ": "PROJECT TEAM",
 "DanışmanDoç. Dr. Emine Uçar": "<span>Advisor</span><br/><b>Assoc. Prof. Dr. Emine Uçar</b>",
 "İzmir Bakırçay Üniversitesi · Yönetim Bilişim Sistemleri": "İzmir Bakırçay University · Management Information Systems",
 "Çatıları kendiniz inceleyin": "Explore the roofs yourself",
