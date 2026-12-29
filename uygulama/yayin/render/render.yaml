@@ -27,6 +27,6 @@ services:
       - key: ANTHROPIC_API_KEY
         sync: false
       - key: GUNLUK_SINIR
-        value: "100"
+        value: "1000"
       - key: IP_SINIR
-        value: "15"
+        value: "1000"
