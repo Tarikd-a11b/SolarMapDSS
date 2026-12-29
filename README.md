@@ -9,6 +9,8 @@ OSB ve kamu binalarında çatı GES uygunluk ve önceliklendirme karar destek si
   <a href="https://tarikd-a11b.github.io/solarmap-dss/"><b>🌐 Siteyi aç</b></a>
   &nbsp;·&nbsp;
   <a href="https://tarikd-a11b.github.io/solarmap-dss/sistem/"><b>🗺️ Haritaya git</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://tarikd-a11b.github.io/solarmap-dss/oyun/"><b>🎮 Çatı oyununu oyna</b></a>
 </p>
 
 <p align="center">
