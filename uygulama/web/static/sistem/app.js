@@ -1076,6 +1076,8 @@ if (!hareketAz) {
 // yontem hatti: gorununce cizgi soldan dolar, duraklar sirayla yanar
 {
   const hat = document.getElementById("hat");
+  // 5-8. gorsellerin ustunde yazi var: Ingilizce surumleri
+  if (EN) hat.querySelectorAll("img").forEach((i) => { i.src = i.src.replace(/(yontem_[5-8]_[a-z]+)\.jpg$/, "$1_en.jpg"); });
   if (hareketAz) hat.classList.add("yandi");
   else {
     hat.classList.add("anim-hazir");
@@ -1818,7 +1820,8 @@ async function baslat() {
   const [npvS, npvB] = para(top.npv_tl);
   const alanKm2 = ozet.satirlar.reduce((a, r) => a + r.cati_alan_m2, 0) / 1e6;
   const yS = { cati: tr(top.cati), alan: `${tr(alanKm2, 2)}<em>km²</em>`, iou: tr(0.878, 3), ges: tr(top.mevcut_ges_cati), uygun: tr(top.uygun_cati ?? top.potansiyelli_cati),
-    uretim: `${tr(top.gwh_yil, 1)}<em>GWh</em>`, npv: `${npvS}<em>${npvB}</em>` };
+    uretim: `${tr(top.gwh_yil, 1)}<em>GWh</em>`, npv: `${npvS}<em>${npvB}</em>`,
+    mc: `${tr(2.42, 2)}<em>${dl("milyar TL", "billion TL")}</em>` }; // Monte Carlo ortancasi, 2026-11-30_mc848
   document.querySelectorAll("#hat [data-y]").forEach((e) => (e.innerHTML = yS[e.dataset.y] || ""));
   document.getElementById("veri-etiket").innerHTML =
     [dl(`Veri: ${tr(top.cati)} çatı`, `Data: ${tr(top.cati)} roofs`), dl(`${tr(top.uygun_cati ?? top.potansiyelli_cati)} çatı panel kurulumuna uygun`, `${tr(top.uygun_cati ?? top.potansiyelli_cati)} suitable for panels`),

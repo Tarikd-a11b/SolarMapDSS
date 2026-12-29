@@ -1226,3 +1226,8 @@ body.grafik-buyuk-acik #analiz > .kap { z-index: 1600; } /* ust menunun (1000) u
   #analiz .a-kart.buyuk { top: 2vh; max-height: 96vh; width: 96vw; padding: 18px 16px; }
   .a-kart.buyuk .grafik svg { max-height: none; }
 }
+
+/* yontem hatti posterle ayni: 8 adim, hepsi ayni catidan gorsel */
+.hat-iz { left: calc(100% / 16); right: calc(100% / 16); }
+.hat-adimlar { grid-template-columns: repeat(8, 1fr); gap: 0 12px; }
+@media (max-width: 1100px) { .hat-iz { left: 17px; right: auto; } .hat-adimlar { grid-template-columns: 1fr; gap: 26px; } }

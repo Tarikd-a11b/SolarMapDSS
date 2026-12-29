@@ -8,9 +8,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Space+Grotesk:wght@700&display=swap">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
-  <link rel="stylesheet" href="style.css?v=deneme31">
+  <link rel="stylesheet" href="style.css?v=deneme32">
   <script src="../i18n.js?v=deneme29"></script>
-  <script src="ceviri.js?v=deneme30"></script>
+  <script src="ceviri.js?v=deneme31"></script>
 </head>
 <body>
   <!-- logo tanimi: sayfada birkac yerde kullanilir -->
@@ -314,54 +314,55 @@
             </li>
             <li style="--i:1">
               <div class="hat-dugum"><span>02</span></div>
-              <figure class="hat-gorsel"><img src="../gorseller/yontem_2_sam.jpg" alt="SAM kutu istemi ve modelin çizdiği çatı maskesi" loading="lazy" width="341" height="426"><figcaption>Kutu istemi + SAM maskesi</figcaption></figure>
+              <figure class="hat-gorsel"><img src="../gorseller/yontem_2_sam.jpg" alt="SAM kutu istemi ve modelin çizdiği çatı maskesi" loading="lazy" width="341" height="426"><figcaption>SAM maskesi</figcaption></figure>
               <h3>Çatı çıkarımı</h3>
               <p>Segment Anything (SAM) modeli uydu görüntüsünde kutu istemiyle çalıştırıldı.</p>
               <div class="hat-deger"><strong data-y="alan">…</strong><small>toplam çatı alanı</small></div>
             </li>
             <li style="--i:2">
               <div class="hat-dugum"><span>03</span></div>
-              <figure class="hat-gorsel"><img src="../gorseller/yontem_3_dogrulama.jpg" alt="İnsan çizimi ile SAM çiziminin karşılaştırması" loading="lazy" width="341" height="426"><figcaption><i class="l-insan"></i>insan <i class="l-model"></i>model · IoU 0,94</figcaption></figure>
+              <figure class="hat-gorsel"><img src="../gorseller/yontem_3_dogrulama.jpg" alt="İnsan çizimi ile SAM çiziminin karşılaştırması" loading="lazy" width="341" height="426"><figcaption><i class="l-insan"></i>insan <i class="l-model"></i>model</figcaption></figure>
               <h3>Doğrulama</h3>
               <p>Model çizimleri insan çizimiyle karşılaştırıldı.</p>
               <div class="hat-deger"><strong data-y="iou">…</strong><small>ortanca IoU</small></div>
             </li>
             <li style="--i:3">
               <div class="hat-dugum"><span>04</span></div>
-              <figure class="hat-gorsel"><img src="../gorseller/yontem_4_ges.jpg" alt="Panelli kısım dışarıda bırakılmış uygun çatı alanı" loading="lazy" width="341" height="426"><figcaption>Uygun alan, paneller hariç</figcaption></figure>
-              <h3>Uygunluk</h3>
-              <p>Panelli çatılar elle işaretlendi. Elle etiketlenmiş çatılarla eğitilen Extra Trees modeli uygun olmayanları ayırdı.</p>
-              <div class="hat-deger"><strong data-y="uygun">…</strong><small>uygun çatı</small></div>
+              <figure class="hat-gorsel"><img src="../gorseller/yontem_4_ges.jpg" alt="Panelli kısım dışarıda bırakılmış uygun çatı alanı" loading="lazy" width="341" height="426"><figcaption>Uygun alan</figcaption></figure>
+              <h3>Mevcut paneller</h3>
+              <p>Panelli çatılar elle işaretlendi, panelle dolu alan hesaptan düşüldü.</p>
+              <div class="hat-deger"><strong data-y="ges">…</strong><small>panel bulunan çatı</small></div>
             </li>
             <li style="--i:4">
               <div class="hat-dugum"><span>05</span></div>
-              <figure class="hat-gorsel grafik"><svg viewBox="0 0 160 200" role="img" aria-label="Aylık üretim, kWh/kWp: en düşük aralıkta 63, en yüksek temmuzda 185">
-  <text class="g-baslik" x="14" y="22">Aylık üretim</text><text class="g-alt" x="14" y="35">kWh / kWp · PVGIS</text>
-  <line class="g-taban" x1="12" x2="148" y1="170" y2="170"/><g class="g-bar"><rect x="14.0" y="129.0" width="9" height="41.0" rx="1.5"/><rect x="25.6" y="123.7" width="9" height="46.3" rx="1.5"/><rect x="37.2" y="101.1" width="9" height="68.9" rx="1.5"/><rect x="48.8" y="86.7" width="9" height="83.3" rx="1.5"/><rect x="60.4" y="73.5" width="9" height="96.5" rx="1.5"/><rect x="72.0" y="68.1" width="9" height="101.9" rx="1.5"/><rect x="83.6" y="58.9" width="9" height="111.1" rx="1.5"/><rect x="95.2" y="67.7" width="9" height="102.3" rx="1.5"/><rect x="106.8" y="85.5" width="9" height="84.5" rx="1.5"/><rect x="118.4" y="104.1" width="9" height="65.9" rx="1.5"/><rect x="130.0" y="123.1" width="9" height="46.9" rx="1.5"/><rect x="141.6" y="132.4" width="9" height="37.6" rx="1.5"/></g>
-  <text class="g-deger" x="88.1" y="53.9">185</text>
-  <text class="g-alt koyu" x="80" y="196" text-anchor="middle">yılda 1.477 kWh / kWp</text><g class="g-ay"><text x="18.5" y="183">O</text><text x="30.1" y="183">Ş</text><text x="41.7" y="183">M</text><text x="53.3" y="183">N</text><text x="64.9" y="183">M</text><text x="76.5" y="183">H</text><text x="88.1" y="183">T</text><text x="99.7" y="183">A</text><text x="111.3" y="183">E</text><text x="122.9" y="183">E</text><text x="134.5" y="183">K</text><text x="146.1" y="183">A</text></g></svg></figure>
+              <figure class="hat-gorsel"><img src="../gorseller/yontem_5_uretim.jpg" alt="Çatı 15'in aylık üretim profili: yılda 181 MWh" loading="lazy" width="341" height="426"></figure>
               <h3>Üretim</h3>
               <p>PVGIS v5.3, güneye 10° eğim; kenar boşluğu ve engel payı düşüldü.</p>
               <div class="hat-deger"><strong data-y="uretim">…</strong><small>yıllık üretim</small></div>
             </li>
             <li style="--i:5">
               <div class="hat-dugum"><span>06</span></div>
-              <figure class="hat-gorsel grafik"><svg viewBox="0 0 160 200" role="img" aria-label="10.000 senaryoda toplam NPV: P10 0,69, medyan 2,42, P90 4,41 milyar TL; taban senaryo 4,10; senaryoların yüzde 96,6'sında kârlı">
-  <text class="g-baslik" x="14" y="22">10.000 senaryo</text><text class="g-alt" x="14" y="35">toplam NPV · milyar TL</text>
-  <line class="g-sifir" x1="32.8" x2="32.8" y1="70" y2="150"/><text class="g-ay" x="32.8" y="160">0</text>
-  <text class="g-deger" x="85.7" y="74" text-anchor="middle">medyan 2,42</text>
-  <rect class="g-aralik" x="47.9" y="86" width="81.6" height="30" rx="6"/>
-  <line class="g-medyan" x1="85.7" x2="85.7" y1="80" y2="122"/>
-  <text class="g-etiket" x="47.9" y="131" text-anchor="middle">0,69</text><text class="g-etiket" x="129.5" y="131" text-anchor="middle">4,41</text>
-  <circle class="g-taban-n" cx="122.5" cy="146" r="4"/><text class="g-etiket koyu" x="114.5" y="149" text-anchor="end">taban 4,10</text>
-  <text class="g-alt" x="80" y="176" text-anchor="middle">P10–P90 aralığı</text>
-  <text class="g-alt koyu" x="80" y="190" text-anchor="middle">senaryoların %96,6'sında kârlı</text></svg></figure>
+              <figure class="hat-gorsel"><img src="../gorseller/yontem_6_uygunluk.jpg" alt="Çatı 15 için uygunluk olasılığı: yüzde 92" loading="lazy" width="341" height="426"></figure>
+              <h3>Uygunluk</h3>
+              <p>Elle etiketlenmiş çatılarla eğitilen Extra Trees modeli uygun olmayanları ayırdı.</p>
+              <div class="hat-deger"><strong data-y="uygun">…</strong><small>uygun çatı</small></div>
+            </li>
+            <li style="--i:6">
+              <div class="hat-dugum"><span>07</span></div>
+              <figure class="hat-gorsel"><img src="../gorseller/yontem_7_ekonomi.jpg" alt="Çatı 15'in 25 yıllık nakit akışı: geri ödeme 6 yıl" loading="lazy" width="341" height="426"></figure>
               <h3>Ekonomi</h3>
-              <p>NPV, geri ödeme ve 10.000 senaryoluk Monte Carlo testi.</p>
+              <p>25 yıllık nakit akışından NPV ve geri ödeme süresi hesaplandı.</p>
               <div class="hat-deger"><strong data-y="npv">…</strong><small>taban senaryo NPV</small></div>
             </li>
+            <li style="--i:7">
+              <div class="hat-dugum"><span>08</span></div>
+              <figure class="hat-gorsel"><img src="../gorseller/yontem_8_belirsizlik.jpg" alt="Çatı 15'in 10.000 senaryodaki NPV aralığı: 0,09–2,85 milyon TL" loading="lazy" width="341" height="426"></figure>
+              <h3>Belirsizlik</h3>
+              <p>Maliyet, kur, fiyat ve faiz 10.000 Monte Carlo senaryosunda değiştirildi.</p>
+              <div class="hat-deger"><strong data-y="mc">…</strong><small>ortanca senaryo NPV</small></div>
+            </li>
           </ol>
-          <p class="hat-not">1–4. adım görselleri aynı gerçek çatıdan: Atatürk OSB, çatı 15 · uydu görüntüsü Esri World Imagery</p>
+          <p class="hat-not">Görsellerin hepsi aynı gerçek çatıdan: Atatürk OSB, çatı 15. 5–8. görsellerdeki rakamlar bu çatıya, alttakiler tüm çatılara ait · uydu görüntüsü Esri World Imagery</p>
         </div>
         <p class="npv-not">Sonuçlar gösterge niteliğindedir. Vergiler ve teşvikler, yasal kurulum sınırı ve sözleşme gücü hesaba katılmadı. Birim maliyet kurulumcu fiyatlarından derlendi; kesin değer için firma teklifi gerekir.</p>
         <div class="yontem-alt">
@@ -410,6 +411,6 @@
       document.write('<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"><\/script>');
     }
   </script>
-  <script src="app.js?v=deneme37"></script>
+  <script src="app.js?v=deneme38"></script>
 </body>
 </html>
